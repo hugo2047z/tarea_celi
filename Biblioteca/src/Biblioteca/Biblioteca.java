@@ -6,6 +6,7 @@ package Biblioteca;
 
 import java.util.ArrayList;
 public class Biblioteca {
+    //clase biblioteca
     //atributos
     //un arraylist es una estructura de datos de java que permite almacenar varios elemento sdentro de una misma coleccion
     //con ArrayList podemos agregar elementos, editarlos sin necesidad de definir un tamaño 
